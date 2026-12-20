@@ -10,17 +10,16 @@ plugins {
     alias(libs.plugins.animalsniffer)
 }
 
-group = "app.template"
+group = "app.ghostunpacker.patches"
 
 patches {
-    // TODO: Update this section with your project details.
     about {
-        name = "UserXYZ Patches"
-        description = "Patches for apps I like"
-        source = "git@github.com:UserXYZ/morphe-patches.git"
-        author = "Awesome dev"
-        contact = "na"
-        website = "na"
+        name = "Ghost-Unpacker Patches"
+        description = "Custom patches by Ghost-Unpacker, starting with Spotify."
+        source = "https://github.com/hackerfantasma7-maker/Spotify-patch.git"
+        author = "Ghost-Unpacker"
+        contact = "https://github.com/hackerfantasma7-maker"
+        website = "https://github.com/hackerfantasma7-maker/Spotify-patch"
         license = "GPLv3"
     }
 }
