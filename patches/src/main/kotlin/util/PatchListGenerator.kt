@@ -1,8 +1,9 @@
 /*
  * Copyright 2025 Morphe.
  * https://github.com/MorpheApp/morphe-patches-template
+ *
+ * Modified by Ghost-Unpacker (2025) for the Ghost-Unpacker Patches project.
  */
-
 package util
 
 import app.morphe.patcher.patch.Patch
